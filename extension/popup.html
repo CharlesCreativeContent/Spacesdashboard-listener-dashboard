@@ -1,0 +1,32 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Spaces Listener Dashboard</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Spaces Listener Dashboard</h1>
+    </header>
+
+    <section id="status" class="status">Checking page…</section>
+
+    <section class="actions">
+      <button id="captureBtn" disabled>Capture now</button>
+      <button id="captureDeepBtn" disabled>Capture full attendee list</button>
+    </section>
+
+    <section id="result" class="result hidden">
+      <h2 id="resultTitle"></h2>
+      <p id="resultMeta"></p>
+      <p id="resultCount"></p>
+    </section>
+
+    <footer>
+      <button id="openDashboardBtn">Open Dashboard</button>
+    </footer>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

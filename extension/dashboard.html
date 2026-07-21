@@ -1,0 +1,49 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Spaces Listener Dashboard</title>
+    <link rel="stylesheet" href="dashboard.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Spaces Listener Dashboard</h1>
+      <div class="header-actions">
+        <input id="searchInput" type="search" placeholder="Search sessions or attendees…" />
+        <button id="exportAllBtn">Export all (JSON)</button>
+        <button id="clearAllBtn" class="danger">Clear all</button>
+      </div>
+    </header>
+
+    <main id="sessionList"></main>
+
+    <template id="sessionTemplate">
+      <article class="session">
+        <div class="session-header">
+          <div>
+            <h2 class="session-title"></h2>
+            <p class="session-meta"></p>
+          </div>
+          <div class="session-actions">
+            <button class="toggleBtn">Show attendees</button>
+            <button class="exportJsonBtn">Export JSON</button>
+            <button class="exportCsvBtn">Export CSV</button>
+            <button class="deleteBtn danger">Delete</button>
+          </div>
+        </div>
+        <table class="attendee-table hidden">
+          <thead>
+            <tr>
+              <th>Name</th>
+              <th>Handle</th>
+              <th>Role</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </article>
+    </template>
+
+    <script src="dashboard.js"></script>
+  </body>
+</html>
